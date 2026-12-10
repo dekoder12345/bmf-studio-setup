@@ -1,0 +1,3 @@
+# Review/import/listy uwag. Bez Whispera, torch i dostawców API.
+# 2.2.6 obsługuje Python 3.10–3.13 i macOS Intel/Apple Silicon.
+numpy==2.2.6

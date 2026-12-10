@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+PYTHONDONTWRITEBYTECODE=1
+export PYTHONDONTWRITEBYTECODE
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if [ ! -x "$ROOT/.venv/bin/python" ]; then
+  echo 'Najpierw uruchom ./install.sh w folderze bmf-studio-setup.' >&2
+  exit 1
+fi
+exec "$ROOT/.venv/bin/python" "$ROOT/scripts/runtime.py" studio "$@"

@@ -1,0 +1,97 @@
+{
+  "origin": "Video Edycja hub, own review integration",
+  "exported": "2026-12-10",
+  "files": [
+    {
+      "path": "narzedzia/recenzja/_mapa.py",
+      "source_sha256": "ee92d5a60137a22574d0914213f175155a1d4358930a514135fc1665574623ac",
+      "export_sha256": "ee92d5a60137a22574d0914213f175155a1d4358930a514135fc1665574623ac"
+    },
+    {
+      "path": "narzedzia/recenzja/_przeniesienie.py",
+      "source_sha256": "ed950f18959d50e61a93b64bd46a982d84242683afcd374e98b2d1b3b10da7a9",
+      "export_sha256": "ed950f18959d50e61a93b64bd46a982d84242683afcd374e98b2d1b3b10da7a9"
+    },
+    {
+      "path": "narzedzia/recenzja/_sceny.py",
+      "source_sha256": "9a9b191f0fda73c42195bfff109ab8fcacbec50bc11e8670150ae3f596358381",
+      "export_sha256": "5ac38691bc1d4ce17ec65c91ab851dde026152314f688087be7034e946236e2e",
+      "changes": [
+        "generic documentation examples, no production names"
+      ]
+    },
+    {
+      "path": "narzedzia/recenzja/_studio.py",
+      "source_sha256": "99996bfade2c4ad3143179c7b7a6fb343abe46ba48497500f3b967ea1a227236",
+      "export_sha256": "d176715faf701e0a86c3c4dc8b2bb9c998185559e8cfb439d44e725151f18ddc",
+      "changes": [
+        "generic documentation examples, no production names"
+      ]
+    },
+    {
+      "path": "narzedzia/recenzja/do_studia.py",
+      "source_sha256": "478c88e30474ca89b03a23955f971da8a3d8b4a1f076b06e5818d916ef45152e",
+      "export_sha256": "1d20e88b5e589d8ec2225392c4c117b0fb4e71631a328aad57a732c84d599257",
+      "changes": [
+        "generic documentation examples, no production names"
+      ]
+    },
+    {
+      "path": "narzedzia/recenzja/lataj_trymer.py",
+      "source_sha256": "503c5e2ebed3a13965e8e8347d1f9b00941e68ed7b69e4e3542c90f00b46635b",
+      "export_sha256": "11bbbf21d1ea99956b347544c3e2b2f42c8e85e06bc2edc53e841e074904f023",
+      "changes": [
+        "generic documentation examples, no production names"
+      ]
+    },
+    {
+      "path": "narzedzia/recenzja/sygnal.py",
+      "source_sha256": "b0f2be13e9e0c8c55be84b36966a9fcfae6e7eb1df16b21aecd99b75280e4332",
+      "export_sha256": "c4c6b85a7c49ad0e4d0519f4b3223591ef5fb84d669032dd6afe86fe1146bff7",
+      "changes": [
+        "portable hook message without source Mac venv path"
+      ]
+    },
+    {
+      "path": "narzedzia/recenzja/uwagi.py",
+      "source_sha256": "7cb42d377fc0006d2a37fbe79674f31fc4c6915637e4f7958d980e85f40a67b3",
+      "export_sha256": "7cebd78b61181616471d4d866253e4be0026cd6aef23d7775caa184fc48f5ee7",
+      "changes": [
+        "generic documentation examples, no production names"
+      ]
+    },
+    {
+      "path": "narzedzia/wspolne/__init__.py",
+      "source_sha256": "6f7c44a53204488950ba6868c14345568de31298511a4dea599c6b5402c965b3",
+      "export_sha256": "6f7c44a53204488950ba6868c14345568de31298511a4dea599c6b5402c965b3"
+    },
+    {
+      "path": "narzedzia/wspolne/media.py",
+      "source_sha256": "3bc2056eb1bf08477e0e062867c1564ae82a9c813036059a4057d51d13067a12",
+      "export_sha256": "3bc2056eb1bf08477e0e062867c1564ae82a9c813036059a4057d51d13067a12"
+    },
+    {
+      "path": "narzedzia/wspolne/dane.py",
+      "source_sha256": "1d2b6f4161214354565ec6ed34f2a7e2cf46ad8803ed59dd0e887a1b3732f32a",
+      "export_sha256": "1d2b6f4161214354565ec6ed34f2a7e2cf46ad8803ed59dd0e887a1b3732f32a"
+    },
+    {
+      "path": "narzedzia/wspolne/czas.py",
+      "source_sha256": "c790289ac9f7ebdcb1f5c206552fd694fde1ead33191c296189c96a6b2b0ae46",
+      "export_sha256": "c790289ac9f7ebdcb1f5c206552fd694fde1ead33191c296189c96a6b2b0ae46"
+    },
+    {
+      "path": "tests/test_recenzja.py",
+      "source": "narzedzia/testy/recenzja/test_recenzja.py",
+      "source_sha256": "f4efc3ac69e48dad32e29bd72670f6c984909b89ac7a1be406702d17211799fe",
+      "changes": [
+        "repository-relative imports",
+        "temporary output folder",
+        "FFmpeg/FFprobe from shared env/PATH resolver",
+        "patch fixtures only through explicit BMF_ORIGINALS/BMF_TEST_KIT",
+        "hook uses test interpreter"
+      ],
+      "export_sha256": "48e49981149d6ce9b41bb039d562334e3d582342e2c516fda3e5d13319143ad4"
+    }
+  ]
+}
